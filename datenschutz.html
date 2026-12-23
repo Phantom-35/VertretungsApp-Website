@@ -37,14 +37,15 @@
     <header class="page-head">
       <h1>Datenschutz&shy;erklärung</h1>
       <p class="lead">Diese Datenschutzerklärung gilt für die Web-App „KAG Vertretungsplan“ unter <a href="https://vertretung-kag.vercel.app" rel="noopener">vertretung-kag.vercel.app</a> (im Folgenden „App“) und für diese Informationsseite. Sie erklärt, welche personenbezogenen Daten dabei verarbeitet werden, wozu, auf welcher Rechtsgrundlage und welche Rechte du hast.</p>
-      <p class="meta">Stand: 5. November 2026</p>
+      <p class="meta">Stand: 23. Dezember 2026</p>
     </header>
 
     <section class="summary" aria-labelledby="kurzfassung">
       <h2 id="kurzfassung">Das Wichtigste in Kürze</h2>
       <ul>
         <li>Kein Konto, keine Namen, keine Cookies, keine Werbung, kein Tracking. Die App speichert keine E-Mail-Adressen.</li>
-        <li>Deine Klasse, Kurse und Einstellungen werden auf deinem Gerät gespeichert – auf dem Server nur, wenn du Benachrichtigungen einschaltest.</li>
+        <li>Deine Klasse, Kurse und Einstellungen – in der Lehrerversion dein Kürzel – werden auf deinem Gerät gespeichert – auf dem Server nur, wenn du Benachrichtigungen einschaltest.</li>
+        <li>In der Lehrerversion wählen Lehrkräfte freiwillig ihr Kürzel. Es gibt keine Anmeldung und keine Prüfung, wer die Person ist. Die App speichert und zeigt keine Namen von Lehrkräften.</li>
         <li>Beim Aufruf fallen technisch notwendige Server-Logdaten (u. a. IP-Adresse) beim Hoster Vercel an.</li>
         <li>Die App und diese Informationsseite erstellen eine anonyme Nutzungsstatistik ohne Cookies.</li>
         <li>Nur wenn du Push-Benachrichtigungen einschaltest, werden deine Push-Adresse und deine Auswahl auf einem Server gespeichert. Schaltest du Push aus oder setzt du die App zurück, werden diese Daten sofort gelöscht.</li>
@@ -128,6 +129,8 @@
           <p>Gespeichert werden:</p>
           <ul>
             <li>die gewählte Klasse und die gewählten Kurs-Lehrkräfte,</li>
+            <li>in der Lehrerversion: das gewählte Kürzel (<code>kag:teacher</code>); Klasse und Kurse bleiben beim Wechsel auf dem Gerät gespeichert, damit du zurückwechseln kannst. Beim Zurückwechseln wird das Kürzel gelöscht,</li>
+            <li>dass du den Hinweis auf die Lehrerversion gesehen hast (<code>kag:teacher-intro</code>),</li>
             <li>eine andere Klasse, die du dir gerade nur ansiehst (im sessionStorage; zurückgesetzt beim Schließen, nach 30 Minuten ohne Nutzung oder am nächsten Tag),</li>
             <li>Einstellungen: Hell/Dunkel, Textgröße, ab wann der nächste Schultag gezeigt wird, „Neu“-Markierungen, gewünschte Benachrichtigungsarten, tägliche Überblicke und ihre Uhrzeiten,</li>
             <li>ob der Knopf „Wo ist das?“ für den Raumplan an ist,</li>
@@ -141,6 +144,7 @@
             <li>über den Service Worker: eine Offline-Kopie der App selbst und die Zahl, die am App-Symbol angezeigt wird.</li>
           </ul>
           <p>Diese Daten bleiben auf deinem Gerät und werden <strong>nicht an den Server übertragen</strong> – mit zwei Ausnahmen: Wenn du Benachrichtigungen einschaltest, werden die in <a href="#push-daten">Abschnitt 5.1</a> genannten Angaben an den Server geschickt; wenn du „Hilfe &amp; Kontakt“ nutzt, die in <a href="#hilfe-kontakt">Abschnitt 6</a> genannten.</p>
+          <p><strong>Lehrerversion:</strong> In derselben App gibt es eine Lehrerversion. Lehrkräfte wählen dort freiwillig ihr Kürzel (2–4 Buchstaben). Es gibt keine Anmeldung und keine Prüfung, wer die Person ist; die App speichert und zeigt keine Namen von Lehrkräften. Ein Kürzel kann aber einer bestimmten Person zugeordnet werden und ist deshalb ein personenbezogenes Datum.</p>
           <p><strong>Raumplan:</strong> Der Raumplan, der sich über „Wo ist das?“ öffnet, steckt vollständig in der App. Er wird ohne Datenübertragung angezeigt: Es wird nichts nachgeladen und nichts an einen Server oder an Dritte geschickt; er funktioniert auch offline.</p>
           <p><strong>Teilen:</strong> Die Knöpfe „Teilen“ in der App öffnen die Teilen-Funktion deines Geräts mit einem Text der Änderungen eines Tages oder kopieren diesen Text in die Zwischenablage. Wohin du ihn schickst, entscheidest du; die App überträgt dabei nichts an den Server.</p>
           <p><strong>Rechtsgrundlage:</strong> Das Speichern und Auslesen dieser Informationen auf deinem Gerät ist nach § 25 Abs. 2 Nr. 2 des Telekommunikation-Digitale-Dienste-Datenschutz-Gesetzes (TDDDG) ohne Einwilligung zulässig, weil es unbedingt erforderlich ist, um den von dir ausdrücklich gewünschten Dienst bereitzustellen (gefilterte Anzeige, deine Einstellungen, Offline-Nutzung). Soweit dabei personenbezogene Daten verarbeitet werden, ist Rechtsgrundlage Art. 6 Abs. 1 lit. f DSGVO.<br>
@@ -156,11 +160,12 @@
           <p>Wenn du Push einschaltest, werden je Gerät folgende Daten auf einem Server gespeichert:</p>
           <ul>
             <li>deine Push-Adresse: die vom Push-Dienst deines Browsers vergebene Adresse (Endpoint-URL) sowie die zugehörigen technischen Schlüssel zur Verschlüsselung,</li>
-            <li>deine Klasse und – in der Oberstufe – die Kürzel der gewählten Lehrkräfte deiner Kurse,</li>
+            <li>deine Klasse und – in der Oberstufe – die Kürzel der gewählten Lehrkräfte deiner Kurse; in der Lehrerversion stattdessen dein Kürzel,</li>
             <li>deine Benachrichtigungs-Einstellungen: über welche Arten von Änderungen du informiert werden möchtest (Ausfälle &amp; EVA, Vertretungen &amp; Betreuung, Raumänderungen &amp; Verlegungen, Klausuren &amp; Veranstaltungen), ob du den Überblick am Abend und/oder am Morgen möchtest und zu welcher Uhrzeit (abends 17, 18, 19 oder 20 Uhr; morgens 6:00, 6:30 oder 7:00 Uhr),</li>
             <li>die Zeitpunkte der Anmeldung, der letzten Änderung und der letzten Testnachricht.</li>
           </ul>
           <p>Es werden <strong>keine Namen, keine E-Mail-Adressen und kein Benutzerkonto</strong> gespeichert. Die Push-Adresse enthält keine direkt identifizierenden Angaben, ist aber eine eindeutige Gerätekennung und wird daher als personenbezogenes Datum behandelt.</p>
+          <p><strong>Lehrerversion:</strong> Statt Klasse und Kursen wird dein Kürzel zusammen mit der Push-Anmeldung deines Geräts gespeichert. Es dient nur dazu, dir Änderungen zu deinem eigenen Kürzel zu melden. Pro Gerät gibt es nur eine Anmeldung: Wechselst du zwischen Schüler- und Lehrerversion, wird sie überschrieben; schaltest du Benachrichtigungen aus, wird sie gelöscht. Ein Kürzel ist kein Name, kann aber einer bestimmten Person zugeordnet werden und ist deshalb ein personenbezogenes Datum.</p>
           <p>Außerdem speichert der Server Daten <strong>ohne Bezug zu einzelnen Personen</strong>: den zuletzt gelesenen Vertretungsplan, um Änderungen zu erkennen (siehe <a href="#plandaten">Abschnitt 9</a>), und kleine Verwaltungswerte, z. B. den Zeitpunkt der letzten Prüfung.</p>
           <p>Die Daten werden in einer Datenbank von <strong>Upstash, Inc.</strong> (Delaware-Gesellschaft mit Sitz in Kalifornien, USA; Datenschutzkontakt: <a href="mailto:privacy@upstash.com">privacy@upstash.com</a>) gespeichert (Serverstandort: Frankfurt am Main, Deutschland). Upstash ist als Auftragsverarbeiter nach Art. 28 DSGVO tätig. Weitere Informationen: <a href="https://upstash.com/trust/privacy.pdf" rel="noopener">Datenschutzerklärung von Upstash</a>.</p>
 
@@ -172,7 +177,7 @@
             <li>Firefox: Mozilla Push Service (Mozilla Corporation),</li>
             <li>Edge unter Windows: Windows Push Notification Services (Microsoft Corporation).</li>
           </ul>
-          <p>Der Inhalt der Nachrichten wird nach dem Web-Push-Standard <strong>Ende-zu-Ende verschlüsselt</strong>; der Push-Dienst kann ihn nicht lesen. Eine Nachricht enthält nur die Änderungen des Plans für deine gewählte Klasse. Der Push-Dienst verarbeitet jedoch die Push-Adresse sowie technische Metadaten (z. B. Zeitpunkt und Größe der Nachricht) und – im Rahmen der Verbindung zu deinem Gerät – deine IP-Adresse. Für diese Verarbeitung gelten die Datenschutzbestimmungen des jeweiligen Anbieters, mit dem du über deinen Browser bzw. dein Betriebssystem ohnehin verbunden bist.</p>
+          <p>Der Inhalt der Nachrichten wird nach dem Web-Push-Standard <strong>Ende-zu-Ende verschlüsselt</strong>; der Push-Dienst kann ihn nicht lesen. Eine Nachricht enthält nur die Änderungen des Plans für deine gewählte Klasse – in der Lehrerversion zu deinem Kürzel. Der Push-Dienst verarbeitet jedoch die Push-Adresse sowie technische Metadaten (z. B. Zeitpunkt und Größe der Nachricht) und – im Rahmen der Verbindung zu deinem Gerät – deine IP-Adresse. Für diese Verarbeitung gelten die Datenschutzbestimmungen des jeweiligen Anbieters, mit dem du über deinen Browser bzw. dein Betriebssystem ohnehin verbunden bist.</p>
 
           <h3 id="push-recht">5.3 Rechtsgrundlage, Widerruf und Löschung</h3>
           <p><strong>Rechtsgrundlage</strong> ist deine Einwilligung nach Art. 6 Abs. 1 lit. a DSGVO und, für das Anlegen der Push-Anmeldung auf deinem Gerät, § 25 Abs. 1 TDDDG.</p>
@@ -188,7 +193,7 @@
           <ul>
             <li>der Text deiner Nachricht und die gewählte Art (bei Fehlern auch, was nicht stimmt),</li>
             <li>deine E-Mail-Adresse, aber nur, wenn du sie freiwillig angibst – ohne sie kann ich dir nicht antworten,</li>
-            <li>sofern du sie nicht abwählst, technische Angaben: Gerät und Betriebssystem, Browser und Gerätekennung (User-Agent), ob die App installiert ist, App-Version, gewählte Klasse bzw. Kurse, Status der Benachrichtigungen, Bildschirmgröße und Darstellung, Stand des geladenen Plans und ob das Gerät online ist.</li>
+            <li>sofern du sie nicht abwählst, technische Angaben: Gerät und Betriebssystem, Browser und Gerätekennung (User-Agent), ob die App installiert ist, App-Version, gewählte Klasse bzw. Kurse (in der Lehrerversion stattdessen das Kürzel), Status der Benachrichtigungen, Bildschirmgröße und Darstellung, Stand des geladenen Plans und ob das Gerät online ist.</li>
           </ul>
           <p>Du siehst alle Angaben vor dem Absenden.</p>
 
@@ -215,21 +220,30 @@
         <section aria-labelledby="planabruf">
           <h2 id="planabruf"><span class="section-no">8</span> Abruf des Vertretungsplans und Zeitdienst</h2>
           <p>Der Server der App lädt den öffentlich zugänglichen Vertretungsplan von den öffentlichen Untis-Seiten der Schule. Dieser Abruf erfolgt durch den Server, nicht durch dein Gerät; <strong>deine IP-Adresse oder andere Daten von dir werden dabei nicht an die Schule weitergegeben</strong>.</p>
+          <p>Außerdem liest der Server die Vertretungen von Pausenaufsichten (Kürzel, Pause, Ort) von der öffentlichen Seite <strong>vertretung.meckenheim-kag.com</strong>. Auch dabei werden <strong>keine Daten von Nutzerinnen und Nutzern an die Schule übertragen</strong>.</p>
           <p>Damit Änderungen auch ohne geöffnete App erkannt werden, ruft der Zeitdienst <strong>cron-job.org</strong> (betrieben von Patrick Schlangen, Deutschland) regelmäßig eine Server-Adresse der App auf, die den Plan prüft und ggf. Push-Benachrichtigungen auslöst. Dabei werden <strong>keine Daten von Nutzerinnen und Nutzern</strong> an cron-job.org übermittelt.</p>
         </section>
 
         <section aria-labelledby="plandaten">
           <h2 id="plandaten"><span class="section-no">9</span> Daten aus dem Vertretungsplan (Lehrkräfte-Kürzel)</h2>
-          <p>Der Vertretungsplan enthält Kürzel von Lehrkräften sowie Klassen, Räume und Fächer. Diese Angaben stammen aus dem von der Schule öffentlich bereitgestellten Plan (Art. 14 Abs. 2 lit. f DSGVO). Sie werden ausschließlich verwendet, um Schülerinnen und Schülern den Plan übersichtlich und gefiltert anzuzeigen und sie über Änderungen zu benachrichtigen.</p>
-          <p><strong>Rechtsgrundlage:</strong> Art. 6 Abs. 1 lit. f DSGVO. Das berechtigte Interesse liegt in der übersichtlichen Bereitstellung bereits öffentlich zugänglicher schulorganisatorischer Informationen. Es werden nur Kürzel verarbeitet, keine Klarnamen; es findet keine Auswertung über einzelne Lehrkräfte statt.</p>
+          <p>Der Vertretungsplan enthält Kürzel von Lehrkräften sowie Klassen, Räume und Fächer, dazu die Vertretungen von Pausenaufsichten (Kürzel, Pause, Ort; siehe <a href="#planabruf">Abschnitt 8</a>). Diese Angaben stammen aus dem von der Schule öffentlich bereitgestellten Plan (Art. 14 Abs. 2 lit. f DSGVO). Sie werden ausschließlich verwendet, um Schülerinnen und Schülern sowie Lehrkräften den Plan übersichtlich und gefiltert anzuzeigen und sie über Änderungen zu benachrichtigen.</p>
+          <p><strong>Rechtsgrundlage:</strong> Art. 6 Abs. 1 lit. f DSGVO. Das berechtigte Interesse liegt in der übersichtlichen Bereitstellung bereits öffentlich zugänglicher schulorganisatorischer Informationen. Für die Lehrerversion kommt hinzu, Lehrkräften die Änderungen zu ihrem eigenen Kürzel übersichtlich anzuzeigen und dafür eine aktuelle Auswahl an Kürzeln bereitzuhalten. Es werden nur Kürzel verarbeitet, keine Klarnamen. Die Lehrerversion filtert den Plan nach einem Kürzel. Weil es keine Anmeldung gibt, kann jede Person jedes Kürzel wählen. Angezeigt werden nur Einträge, die ohnehin auf den öffentlichen Seiten der Schule stehen; es entsteht kein Verlauf und kein Profil.</p>
           <p><strong>Speicherdauer:</strong> Der Plan wird nicht dauerhaft gespeichert, und es entsteht kein Verlauf:</p>
           <ul>
             <li><strong>Server:</strong> Der Server hält den abgerufenen Plan höchstens 5 Minuten im Arbeitsspeicher. Das Servernetz von Vercel speichert die Antwort zusätzlich höchstens 60 Sekunden zwischen (während einer Neuladung bis zu weitere 4 Minuten).</li>
             <li><strong>Benachrichtigungen:</strong> Um Änderungen zu erkennen, liegt in der Datenbank bei Upstash (siehe <a href="#push-daten">Abschnitt 5.1</a>) eine Liste der Einträge ab dem aktuellen Tag (Datum, Klasse, Stunde, Art der Änderung, Lehrkraft-Kürzel, Raum, Fach, Hinweistext). Diese Liste wird bei jeder Prüfung, etwa alle 10 Minuten, vollständig überschrieben; Einträge vergangener Tage werden dabei entfernt.</li>
             <li><strong>Dein Gerät:</strong> Die Offline-Kopie des zuletzt geladenen Plans wird bei jedem Laden überschrieben und mit „App zurücksetzen“ gelöscht (siehe <a href="#lokal">Abschnitt 4</a>).</li>
+            <li><strong>Pausenaufsichten:</strong> Sie werden nicht bei Upstash gespeichert, nicht für die Erkennung von Änderungen benutzt und lösen keine Benachrichtigungen aus. Der Server hält sie höchstens 5 Minuten im Arbeitsspeicher. Das Servernetz von Vercel speichert die Antwort 60 Sekunden zwischen und darf sie danach noch bis zu 4 Minuten ausliefern, während es sie erneuert. Auf deinem Gerät werden sie nicht dauerhaft gespeichert.</li>
           </ul>
+          <p><strong>Kürzelliste der Lehrerversion:</strong> Neue Kürzel aus dem öffentlichen Plan nimmt der Server automatisch in eine Auswahlliste in der Datenbank bei Upstash auf (siehe <a href="#push-daten">Abschnitt 5.1</a>) – ohne Namen und ohne Verbindung zu Nutzerinnen und Nutzern. Das geschieht in zwei Stufen:</p>
+          <ul>
+            <li><strong>Vorgemerkt:</strong> Ein Kürzel, das erst an einem Tag im Plan gesehen wurde, wird nur vorgemerkt. Taucht es nicht innerhalb von 60 Tagen an einem zweiten Tag auf, wird es verworfen; gelöscht wird bei der nächsten Planänderung nach Ablauf der 60 Tage.</li>
+            <li><strong>Aufgenommen:</strong> Ein Kürzel, das an zwei verschiedenen Tagen gesehen wurde, wird in die Auswahlliste aufgenommen. Dafür gibt es keine automatische Löschfrist: Es bleibt, bis ich es sperre – zum Beispiel nach einem Widerspruch oder wenn es nicht mehr gebraucht wird – oder bis ich es in die feste Liste der App übernehme.</li>
+          </ul>
+          <p>Über ein neues Kürzel bekomme ich eine Nachricht über den Dienst ntfy (siehe <a href="#hilfe-kontakt-weg">Abschnitt 6.2</a>); sie enthält nur das neue Kürzel, keine Daten von Nutzerinnen und Nutzern.</p>
+          <p><strong>Feste Kürzelliste:</strong> Neben den automatisch gefundenen Kürzeln enthält die App eine feste Liste mit Kürzeln. Sie stammt aus einer gedruckten Übersicht der Schule. Übernommen wurden nur die Kürzel, keine Namen und keine Fächer. Diese Liste ist Teil der App und liegt nicht bei Upstash.</p>
           <p><strong>Bildschirmfotos auf dieser Website:</strong> Die Startseite zeigt eigene Bildschirmfotos der App, aufgenommen im Oktober 2026. Sie zeigen einen echten Ausschnitt des öffentlich zugänglichen Plans, darunter Lehrkräfte-Kürzel. Daten von Nutzerinnen und Nutzern sind darauf nicht zu sehen. Die Bilder liegen auf dem eigenen Server und werden nicht von fremden Diensten geladen.</p>
-          <p>Betroffene Lehrkräfte können der Verarbeitung nach Art. 21 DSGVO widersprechen; bitte wende dich dazu an die oben genannte E-Mail-Adresse.</p>
+          <p>Betroffene Lehrkräfte können der Verarbeitung nach Art. 21 DSGVO widersprechen, auch der Aufnahme ihres Kürzels in die Auswahlliste oder in die feste Liste der Lehrerversion; bitte wende dich dazu an die oben genannte E-Mail-Adresse.</p>
         </section>
 
         <section aria-labelledby="kontakt">
@@ -259,9 +273,10 @@
 
         <section aria-labelledby="drittland">
           <h2 id="drittland"><span class="section-no">12</span> Empfänger und Übermittlung in Drittländer</h2>
-          <p>Empfänger personenbezogener Daten sind die oben genannten Dienstleister (Vercel, Upstash) als Auftragsverarbeiter, bei Push-Benachrichtigungen der Push-Dienst deines Browsers bzw. Betriebssystems und, wenn du „Hilfe &amp; Kontakt“ direkt absendest, der Benachrichtigungsdienst ntfy.sh sowie für die Zustellung auf mein Handy Google Firebase Cloud Messaging (siehe <a href="#hilfe-kontakt">Abschnitt 6</a>). Wenn du das Kontaktformular auf dieser Website nutzt, ist außerdem Formspree Empfänger (siehe <a href="#kontaktformular">Abschnitt 10.1</a>).</p>
+          <p>Empfänger personenbezogener Daten sind die oben genannten Dienstleister (Vercel, Upstash) als Auftragsverarbeiter, bei Push-Benachrichtigungen der Push-Dienst deines Browsers bzw. Betriebssystems und, wenn du „Hilfe &amp; Kontakt“ direkt absendest, der Benachrichtigungsdienst ntfy.sh sowie für die Zustellung auf mein Handy Google Firebase Cloud Messaging (siehe <a href="#hilfe-kontakt">Abschnitt 6</a>). Wenn du das Kontaktformular auf dieser Website nutzt, ist außerdem Formspree Empfänger (siehe <a href="#kontaktformular">Abschnitt 10.1</a>). Meldungen über neue Kürzel in der Auswahlliste der Lehrerversion gehen über ntfy an mich (siehe <a href="#plandaten">Abschnitt 9</a>); sie enthalten nur das Kürzel.</p>
           <p>Vercel Inc. und Upstash, Inc. haben ihren Sitz in den USA. Die Serverfunktionen und die Datenbank laufen zwar in Frankfurt am Main, ein Zugriff aus den USA (z. B. durch Wartung oder das weltweite Servernetz von Vercel) ist aber nicht ausgeschlossen. Beide Unternehmen sind nach eigenen Angaben unter dem <strong>EU-US Data Privacy Framework</strong> zertifiziert; für die USA besteht insoweit ein Angemessenheitsbeschluss der EU-Kommission (Art. 45 DSGVO). Ergänzend werden die Standardvertragsklauseln der EU-Kommission (Art. 46 Abs. 2 lit. c DSGVO) als Bestandteil der Auftragsverarbeitungsverträge verwendet. Den aktuellen Zertifizierungsstatus kannst du unter <a href="https://www.dataprivacyframework.gov/list" rel="noopener">dataprivacyframework.gov</a> prüfen.</p>
           <p><strong>„Hilfe &amp; Kontakt“:</strong> ntfy.sh wird nach eigenen Angaben bei DigitalOcean (USA) betrieben, und die Zustellung an mein iPhone läuft über Google Firebase Cloud Messaging (Google LLC, USA). Eine Übermittlung deiner Nachricht in die USA kann deshalb nicht ausgeschlossen werden. Für diesen Weg besteht kein Vertrag zur Auftragsverarbeitung. Die Nutzung ist freiwillig: Du kannst die Geräte-Angaben abwählen oder mir stattdessen eine normale E-Mail schreiben.</p>
+          <p><strong>Meldungen über neue Kürzel:</strong> Sie nehmen denselben Weg über ntfy und enthalten nur das neue Kürzel, keine Daten von Nutzerinnen und Nutzern. Eine Übermittlung des Kürzels in die USA kann dabei nicht ausgeschlossen werden.</p>
           <p><strong>Kontaktformular:</strong> Formspree, Inc. verarbeitet die Daten nach eigenen Angaben in den USA. Eine Übermittlung deiner Nachricht in die USA findet deshalb statt. Für diesen Weg besteht kein Vertrag zur Auftragsverarbeitung. Die Nutzung ist freiwillig: Du kannst mir stattdessen über die App oder per E-Mail schreiben.</p>
         </section>
 
@@ -276,11 +291,13 @@
               <tbody>
                 <tr><td>Server-Logfiles (inkl. IP)</td><td data-label="Wo">Vercel</td><td data-label="Rechtsgrundlage">Art. 6 Abs. 1 lit. f</td><td data-label="Löschung">automatisch nach kurzer Zeit</td></tr>
                 <tr><td>Nutzungsstatistik</td><td data-label="Wo">Vercel</td><td data-label="Rechtsgrundlage">Art. 6 Abs. 1 lit. f</td><td data-label="Löschung">Besucher-Hash nach 24 h; nur aggregierte Werte bleiben</td></tr>
-                <tr><td>Auswahl, Einstellungen, Offline-Plan</td><td data-label="Wo">nur dein Gerät</td><td data-label="Rechtsgrundlage">§ 25 Abs. 2 Nr. 2 TDDDG</td><td data-label="Löschung">„App zurücksetzen“ oder Browserdaten löschen</td></tr>
-                <tr><td>Push-Anmeldung, Auswahl und Benachrichtigungs-Einstellungen</td><td data-label="Wo">Upstash</td><td data-label="Rechtsgrundlage">Art. 6 Abs. 1 lit. a</td><td data-label="Löschung">sofort beim Ausschalten oder „App zurücksetzen“; automatisch, wenn ungültig</td></tr>
+                <tr><td>Auswahl (Klasse und Kurse bzw. Kürzel), Einstellungen, Offline-Plan</td><td data-label="Wo">nur dein Gerät</td><td data-label="Rechtsgrundlage">§ 25 Abs. 2 Nr. 2 TDDDG</td><td data-label="Löschung">„App zurücksetzen“ oder Browserdaten löschen</td></tr>
+                <tr><td>Push-Anmeldung, Auswahl (Klasse und Kurse bzw. Kürzel) und Benachrichtigungs-Einstellungen</td><td data-label="Wo">Upstash</td><td data-label="Rechtsgrundlage">Art. 6 Abs. 1 lit. a</td><td data-label="Löschung">sofort beim Ausschalten oder „App zurücksetzen“; automatisch, wenn ungültig</td></tr>
                 <tr><td>Nachrichten über „Hilfe &amp; Kontakt“</td><td data-label="Wo">ntfy.sh (DigitalOcean, USA), Google Firebase, Handy des Betreibers</td><td data-label="Rechtsgrundlage">Art. 6 Abs. 1 lit. f</td><td data-label="Löschung">bei ntfy.sh höchstens 12 h; beim Betreiber nach Erledigung, spätestens nach 6 Monaten</td></tr>
                 <tr><td>IP-Adresse bei „Hilfe &amp; Kontakt“</td><td data-label="Wo">Vercel (Arbeitsspeicher)</td><td data-label="Rechtsgrundlage">Art. 6 Abs. 1 lit. f</td><td data-label="Löschung">nach höchstens 10 Min.</td></tr>
                 <tr><td>Einträge des Vertretungsplans</td><td data-label="Wo">Vercel (Arbeitsspeicher, CDN), Upstash</td><td data-label="Rechtsgrundlage">Art. 6 Abs. 1 lit. f</td><td data-label="Löschung">max. 5 Min. bzw. bei jeder Prüfung (ca. alle 10 Min.) überschrieben; vergangene Tage entfernt</td></tr>
+                <tr><td>Pausenaufsichten</td><td data-label="Wo">Vercel (Arbeitsspeicher, CDN)</td><td data-label="Rechtsgrundlage">Art. 6 Abs. 1 lit. f</td><td data-label="Löschung">max. 5 Min.; im Servernetz 60 s, beim Erneuern bis zu weitere 4 Min.</td></tr>
+                <tr><td>Kürzelliste der Lehrerversion (ohne Namen, ohne Nutzerbezug)</td><td data-label="Wo">Upstash; Meldung über neue Kürzel über ntfy</td><td data-label="Rechtsgrundlage">Art. 6 Abs. 1 lit. f</td><td data-label="Löschung">Vorgemerkte Kürzel: nach 60 Tagen (bei der nächsten Planänderung); aufgenommene Kürzel: bis sie nicht mehr gebraucht werden oder ihnen widersprochen wird</td></tr>
                 <tr><td>Kontaktformular dieser Website</td><td data-label="Wo">Formspree (USA), Postfach des Betreibers</td><td data-label="Rechtsgrundlage">Art. 6 Abs. 1 lit. f</td><td data-label="Löschung">nach Erledigung, spätestens nach 6 Monaten</td></tr>
                 <tr><td>E-Mail-Anfragen</td><td data-label="Wo">Postfach des Betreibers</td><td data-label="Rechtsgrundlage">Art. 6 Abs. 1 lit. f / c</td><td data-label="Löschung">nach Erledigung</td></tr>
               </tbody>
@@ -319,7 +336,7 @@
           <p>Die Bereitstellung von Daten ist weder gesetzlich noch vertraglich vorgeschrieben. Ohne die technisch notwendigen Verbindungsdaten (Abschnitt 2) kann die App nicht ausgeliefert werden; ohne Push-Anmeldung kannst du die App weiterhin vollständig nutzen, erhältst aber keine Benachrichtigungen.</p>
           <p>Die Verbindung zur App und zu dieser Seite ist per HTTPS (TLS) verschlüsselt.</p>
           <p>Ich passe diese Datenschutzerklärung an, wenn sich die App oder die Rechtslage ändert. Es gilt die jeweils hier veröffentlichte Fassung.</p>
-          <p class="meta">Stand: 5. November 2026</p>
+          <p class="meta">Stand: 23. Dezember 2026</p>
         </section>
       </div>
     </div>
