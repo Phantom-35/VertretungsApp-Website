@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lehrerversion – KAG Vertretungsplan</title>
+  <meta name="description" content="Die Lehrerversion der Web-App „KAG Vertretungsplan“: Lehrkräfte wählen ihr Kürzel und sehen, wen sie vertreten und welche ihrer Stunden sich ändern.">
+  <meta name="theme-color" content="#f5efe2" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#12191b" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/source-serif-4.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/nav.js" defer></script>
+  <script defer src="/_vercel/insights/script.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#inhalt">Zum Inhalt springen</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="/"><img src="/favicon.svg" alt="" width="24" height="24"><span class="brand-name">KAG Vertretungsplan</span></a>
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="hauptnavigation" aria-label="Menü öffnen"><span class="menu-icon" aria-hidden="true"></span></button>
+      <nav class="site-nav" id="hauptnavigation" aria-label="Hauptnavigation">
+        <ul>
+          <li><a href="/hilfe">Hilfe</a></li>
+          <li><a href="/lehrer" aria-current="page">Lehrkräfte</a></li>
+          <li><a href="/datenschutz">Datenschutz</a></li>
+          <li><a href="/impressum">Impressum</a></li>
+          <li><a href="/kontakt">Kontakt</a></li>
+        </ul>
+      </nav>
+      <a class="button header-cta" href="https://vertretung-kag.vercel.app" rel="noopener">App öffnen</a>
+    </div>
+  </header>
+
+  <main id="inhalt" class="page">
+    <header class="page-head">
+      <p class="eyebrow"><span class="badge">Neu</span></p>
+      <h1>Lehrerversion</h1>
+      <p class="lead">In derselben App gibt es jetzt eine Version für Lehrkräfte: Du wählst dein Kürzel und siehst, wen du vertrittst und welche deiner Stunden sich ändern.</p>
+      <div class="actions">
+        <a class="button" href="https://vertretung-kag.vercel.app/lehrer" rel="noopener">Lehrerversion öffnen</a>
+        <a class="link-arrow" href="#so-gehts">So geht’s</a>
+      </div>
+    </header>
+
+    <div class="prose">
+      <section aria-labelledby="was-du-siehst">
+        <h2 id="was-du-siehst">Was du siehst</h2>
+        <dl class="terms">
+          <dt>„Du vertrittst“</dt>
+          <dd>Klasse, Stunde, Raum und für wen.</dd>
+          <dt>„Dein Unterricht ändert sich“</dt>
+          <dd>Zum Beispiel Entfall, EVA, ein anderer Raum oder eine Vertretung durch jemand anderen.</dd>
+          <dt>Nachrichten zum Tag</dt>
+          <dd>Wie bisher.</dd>
+          <dt>Pausenaufsichten</dt>
+          <dd>Vertretungen von Pausenaufsichten, ohne Gewähr. Sie kommen von einer zweiten Seite der Schule. Ist sie nicht erreichbar, steht dort ein Hinweis.</dd>
+        </dl>
+      </section>
+
+      <section aria-labelledby="so-gehts">
+        <h2 id="so-gehts">So geht’s</h2>
+        <ol>
+          <li>Öffne <a href="https://vertretung-kag.vercel.app/lehrer" rel="noopener">vertretung-kag.vercel.app/lehrer</a> – oder tippe in der App auf das Zahnrad und dann auf „Ich bin Lehrkraft: zur Lehrerversion …“.</li>
+          <li>Wähle dein Kürzel aus, zum Beispiel „ABC“. Fehlt es, wähle „Nicht dabei? Selbst eingeben …“.</li>
+          <li>Bestätige den Wechsel. Ohne Bestätigung ändert sich nichts.</li>
+        </ol>
+        <div class="actions">
+          <a class="button" href="https://vertretung-kag.vercel.app/lehrer" rel="noopener">Lehrerversion öffnen</a>
+        </div>
+      </section>
+
+      <section aria-labelledby="benachrichtigungen">
+        <h2 id="benachrichtigungen">Benachrichtigungen</h2>
+        <ul>
+          <li>Auf Wunsch kommt eine Nachricht, sobald sich zu deinem Kürzel etwas ändert. Für die Klasse kommen dann keine mehr.</li>
+          <li>Für Pausenaufsichten gibt es keine Benachrichtigungen.</li>
+        </ul>
+        <p class="note"><strong>iPhone:</strong> Dafür musst du die App zuerst zum Home-Bildschirm hinzufügen. <a href="/hilfe#installieren">So geht’s</a></p>
+      </section>
+
+      <section aria-labelledby="zurueck">
+        <h2 id="zurueck">Zurück zur Schülerversion</h2>
+        <p>Öffne die Einstellungen und tippe auf „Zur Schülerversion wechseln …“. Eine vorher gewählte Klasse und die Kurse sind dann wieder da.</p>
+      </section>
+
+      <section aria-labelledby="gut-zu-wissen">
+        <h2 id="gut-zu-wissen">Gut zu wissen</h2>
+        <ul>
+          <li>Es gibt keine Anmeldung und kein Passwort.</li>
+          <li>Gezeigt wird nur, was ohnehin auf den öffentlichen Seiten der Schule steht – und nur Kürzel, keine Namen.</li>
+          <li>Fällt die Hauptquelle aus, kommt der Plan von der Ersatzseite der Schule. Dort steht nicht, wessen Unterricht vertreten wird; deshalb können eigene Änderungen fehlen. Die App weist dann darauf hin.</li>
+          <li>Maßgeblich ist immer der Plan der Schule.</li>
+          <li>Wer nicht möchte, dass sein Kürzel in der Auswahl steht, kann sich <a href="/kontakt">bei mir melden</a>.</li>
+        </ul>
+        <p>Was mit den Daten passiert, steht in der <a href="/datenschutz">Datenschutzerklärung</a>.</p>
+        <p class="notice">Der KAG Vertretungsplan ist ein privates, nicht kommerzielles Projekt und kein Angebot der Schule.</p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>Privates, nicht kommerzielles Projekt – kein offizielles Angebot des Konrad-Adenauer-Gymnasiums Meckenheim. Maßgeblich ist immer der Plan der Schule.</p>
+      <ul>
+        <li><a href="https://vertretung-kag.vercel.app" rel="noopener">Zur App</a></li>
+        <li><a href="/hilfe">Hilfe</a></li>
+        <li><a href="/lehrer">Lehrerversion</a></li>
+        <li><a href="/kontakt">Kontakt</a></li>
+        <li><a href="/impressum">Impressum</a></li>
+        <li><a href="/datenschutz">Datenschutz</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>
