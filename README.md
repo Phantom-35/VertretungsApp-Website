@@ -14,6 +14,7 @@ liegen selbst gehostet unter `fonts/` – es wird nichts von Google Fonts o. Ä.
 | --- | --- |
 | `index.html` | `/` |
 | `hilfe.html` | `/hilfe` |
+| `lehrer.html` | `/lehrer` (Vorstellung der Lehrerversion der App) |
 | `kontakt.html` | `/kontakt` (Kontaktseite mit Formular über Formspree) |
 | `impressum.html` | `/impressum` |
 | `datenschutz.html` | `/datenschutz` |
